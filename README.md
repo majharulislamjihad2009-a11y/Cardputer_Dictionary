@@ -66,7 +66,7 @@ On boot, a splash screen explains the controls and waits for ENTER; after that, 
 
 1. Format a microSD card as **FAT32**.
 2. Create a folder named `dict` at the **root** of the card.
-3. Copy `index.idx` and `data.bin` into it, so the card looks like:
+3. Copy [index.idx](https://github.com/majharulislamjihad2009-a11y/Cardputer_Dictionary/blob/main/index.idx) and [data.bin](https://github.com/majharulislamjihad2009-a11y/Cardputer_Dictionary/blob/main/data.bin) into it, so the card looks like:
    ```
    /dict/index.idx
    /dict/data.bin
