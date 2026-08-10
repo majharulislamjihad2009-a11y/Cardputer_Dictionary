@@ -170,5 +170,4 @@ Both datasets are open — see their respective repositories/licenses for terms.
 - Search is exact-word (case-insensitive) with alphabetical suggestions as a fallback; it isn't fuzzy/typo-tolerant.
 
 ## License
-
-*(Add your chosen license here — e.g. MIT — and note that the bundled dictionary data is derived from wordset-dictionary and WordNet, which have their own separate open licenses.)*
+MIT license 
